@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-23T17:00:32+00:00",
+    "generated_at": "2026-11-30T17:58:59+00:00",
     "record_count": 279,
     "rejected_count": 63,
     "province_backfill": {
@@ -83,7 +83,7 @@
       "source_name": "BundledLegacyPumangol",
       "source_url": "https://www.pumangol.co.ao/pt/institucional/mapa-de-postos-de-abastecimento",
       "source_id": "Caxito",
-      "scraped_at": "2026-11-23T17:00:27+00:00",
+      "scraped_at": "2026-11-30T17:58:55+00:00",
       "province_inferred": false,
       "rejection_reasons": [
         "null island coordinates"
