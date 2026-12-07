@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T17:58:59+00:00",
+    "generated_at": "2026-12-07T18:04:14+00:00",
     "record_count": 279,
     "rejected_count": 63,
     "province_backfill": {
@@ -30,7 +30,7 @@
         "status": "stale_reused",
         "record_count": 80,
         "is_stale": true,
-        "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+        "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=30)"
       },
       {
         "source": "Pumangol",
@@ -53,7 +53,7 @@
         "status": "stale_reused",
         "record_count": 80,
         "is_stale": true,
-        "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+        "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Read timed out. (read timeout=30)"
       },
       {
         "source": "Pumangol",
@@ -83,7 +83,7 @@
       "source_name": "BundledLegacyPumangol",
       "source_url": "https://www.pumangol.co.ao/pt/institucional/mapa-de-postos-de-abastecimento",
       "source_id": "Caxito",
-      "scraped_at": "2026-11-30T17:58:55+00:00",
+      "scraped_at": "2026-12-07T18:03:40+00:00",
       "province_inferred": false,
       "rejection_reasons": [
         "null island coordinates"
