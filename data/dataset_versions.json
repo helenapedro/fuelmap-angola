@@ -270,5 +270,39 @@
         "is_stale": false
       }
     ]
+  },
+  {
+    "version_id": "2026-12-28T15:18:14+00:00",
+    "snapshot_origin": "helenapedro/fuelmap-angola:data/stations_clean.json",
+    "generated_at": "2026-12-28T15:18:14+00:00",
+    "record_count": 281,
+    "rejected_count": 64,
+    "freshness_status_at_publication": "fresh",
+    "source_status_summary": [
+      {
+        "source": "BundledLegacyPumangol",
+        "status": "loaded",
+        "record_count": 80,
+        "is_stale": false
+      },
+      {
+        "source": "OpenStreetMap",
+        "status": "loaded",
+        "record_count": 344,
+        "is_stale": false
+      },
+      {
+        "source": "SonangolOpenStreetMap",
+        "status": "loaded",
+        "record_count": 82,
+        "is_stale": false
+      },
+      {
+        "source": "Pumangol",
+        "status": "failed",
+        "record_count": 0,
+        "is_stale": false
+      }
+    ]
   }
 ]

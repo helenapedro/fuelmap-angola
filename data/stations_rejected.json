@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T13:56:52+00:00",
-    "record_count": 279,
-    "rejected_count": 63,
+    "generated_at": "2026-12-28T15:18:14+00:00",
+    "record_count": 281,
+    "rejected_count": 64,
     "province_backfill": {
       "version": 2,
-      "filled_count": 62
+      "filled_count": 71
     },
     "geocode_backfill": {
       "version": 2,
-      "address_filled": 0
+      "address_filled": 130
     },
     "source_status": [
       {
@@ -20,17 +20,15 @@
       },
       {
         "source": "OpenStreetMap",
-        "status": "stale_reused",
-        "record_count": 187,
-        "is_stale": true,
-        "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+        "status": "loaded",
+        "record_count": 344,
+        "is_stale": false
       },
       {
         "source": "SonangolOpenStreetMap",
-        "status": "stale_reused",
-        "record_count": 80,
-        "is_stale": true,
-        "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+        "status": "loaded",
+        "record_count": 82,
+        "is_stale": false
       },
       {
         "source": "Pumangol",
@@ -42,20 +40,6 @@
     ],
     "source_errors": [
       {
-        "source": "OpenStreetMap",
-        "status": "stale_reused",
-        "record_count": 187,
-        "is_stale": true,
-        "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
-      },
-      {
-        "source": "SonangolOpenStreetMap",
-        "status": "stale_reused",
-        "record_count": 80,
-        "is_stale": true,
-        "error": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
-      },
-      {
         "source": "Pumangol",
         "status": "failed",
         "record_count": 0,
@@ -65,8 +49,8 @@
     ],
     "confidence_counts": {
       "operador_via_listagem_publica": 0,
-      "operador_via_osm": 80,
-      "base_publica_osm": 199
+      "operador_via_osm": 81,
+      "base_publica_osm": 200
     }
   },
   "stations": [
@@ -83,7 +67,7 @@
       "source_name": "BundledLegacyPumangol",
       "source_url": "https://www.pumangol.co.ao/pt/institucional/mapa-de-postos-de-abastecimento",
       "source_id": "Caxito",
-      "scraped_at": "2026-12-21T13:56:48+00:00",
+      "scraped_at": "2026-12-28T15:18:08+00:00",
       "province_inferred": false,
       "rejection_reasons": [
         "null island coordinates"
@@ -102,13 +86,11 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/641259539",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "rejection_reasons": [
         "possible encoding or html entity issue"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "TotalEnergies",
@@ -123,13 +105,11 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/912806787",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "rejection_reasons": [
         "possible encoding or html entity issue"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -144,16 +124,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/2266863113",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -168,16 +146,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/5169888524",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": true,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -192,16 +168,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/5553546454",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": true,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -210,22 +184,20 @@
       "province": "Luanda",
       "municipality": "Luanda",
       "country": "Angola",
-      "latitude": -8.968846,
-      "longitude": 13.4098958,
+      "latitude": -8.9688463,
+      "longitude": 13.4098874,
       "source_type": "openstreetmap",
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/605403342",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": true,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -240,16 +212,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/605403376",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": true,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -264,16 +234,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/636517464",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": true,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -288,16 +256,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/1650583781",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -312,16 +278,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/2020014114",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -336,16 +300,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/2542138305",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -360,16 +322,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/3094144003",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -384,16 +344,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/3507061952",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -408,16 +366,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/3747403904",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -432,16 +388,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/3747403906",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -456,16 +410,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/3747439909",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -480,16 +432,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/4224378190",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -504,16 +454,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/4634526889",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -528,16 +476,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/4639642647",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -552,16 +498,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/6436550885",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -576,16 +520,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/6436565014",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -600,16 +542,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/6440232586",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -624,16 +564,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/6466143496",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -648,16 +586,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/6964921387",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -672,16 +608,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/6964921388",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -696,16 +630,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/7291448285",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -720,16 +652,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/10621426129",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -744,16 +674,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/11358589547",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -768,16 +696,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/11967461569",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -792,16 +718,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/11967461769",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -816,16 +740,36 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "node/13404088501",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
+      ]
+    },
+    {
+      "operator": "Unknown",
+      "station": "node/14252170922",
+      "address": "",
+      "province": "",
+      "municipality": "",
+      "country": "Angola",
+      "latitude": -12.7869757,
+      "longitude": 15.7436496,
+      "source_type": "openstreetmap",
+      "source_name": "OpenStreetMap",
+      "source_url": "https://www.openstreetmap.org",
+      "source_id": "node/14252170922",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
+      "province_inferred": false,
+      "merged_sources": [
+        "OpenStreetMap"
       ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      "rejection_reasons": [
+        "station name is an OSM element id"
+      ]
     },
     {
       "operator": "Unknown",
@@ -840,16 +784,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/424826302",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -864,16 +806,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/434750815",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -888,16 +828,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/496339360",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -912,16 +850,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/496950641",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -936,16 +872,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/498247609",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -960,16 +894,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/636984173",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -984,16 +916,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/637660684",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1008,16 +938,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/641259538",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1032,16 +960,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/655437006",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1056,16 +982,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/675117984",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1080,16 +1004,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/701039570",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1104,16 +1026,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/701039573",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1128,16 +1048,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/705430395",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1152,16 +1070,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/705448437",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1176,16 +1092,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/741808858",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1200,16 +1114,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/744958362",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1224,16 +1136,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/820001160",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1248,16 +1158,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/838018956",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1272,16 +1180,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/838018959",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1296,16 +1202,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/916358592",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1320,16 +1224,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1050674682",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1344,16 +1246,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1051585059",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1368,16 +1268,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1052308010",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1392,16 +1290,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1052758335",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1416,16 +1312,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1053081661",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1440,16 +1334,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1158307699",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1464,16 +1356,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1178800353",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1488,16 +1378,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1200821193",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1512,16 +1400,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1234291482",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1536,16 +1422,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1235181162",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     },
     {
       "operator": "Unknown",
@@ -1560,16 +1444,14 @@
       "source_name": "OpenStreetMap",
       "source_url": "https://www.openstreetmap.org",
       "source_id": "way/1275729957",
-      "scraped_at": "2026-09-23T10:51:04+00:00",
+      "scraped_at": "2026-12-28T15:18:09+00:00",
       "province_inferred": false,
       "merged_sources": [
         "OpenStreetMap"
       ],
       "rejection_reasons": [
         "station name is an OSM element id"
-      ],
-      "is_stale": true,
-      "stale_reason": "502 Server Error: Bad Gateway for url: https://overpass-api.de/api/interpreter"
+      ]
     }
   ]
 }
